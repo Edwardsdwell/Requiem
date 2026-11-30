@@ -1,4 +1,5 @@
-# Plataforma unificada de aprendizaje no supervisado
+# Plataforma unificada de aprendizaje no supervisado sobre aves
+
 Una aplicación Streamlit que analiza el dataset PostgreSQL `aves_db` en **audio, imágenes, texto y coordenadas**
 con las **12 opciones algorítmicas** y las **13 comparativas** , más dos comparativas nuevas
 (varios algoritmos / varios valores de un parámetro). 
